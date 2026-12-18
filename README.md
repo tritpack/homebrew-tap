@@ -14,4 +14,4 @@ brew tap tritpack/tap
 brew install trit
 ```
 
-this formula builds trit from the tagged source using rust.
+this formula installs prebuilt trit binaries for macos (arm64, x86_64) and linux (x86_64, arm64), checked against the sha256 sums on the release.
