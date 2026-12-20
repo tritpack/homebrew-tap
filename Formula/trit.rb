@@ -1,28 +1,28 @@
 class Trit < Formula
   desc "lossless file compression with an optional ternary state space model"
   homepage "https://github.com/tritpack/trit"
-  version "1.0.0"
+  version "1.5.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
-      url "https://github.com/tritpack/trit/releases/download/v1.0.0/trit-v1.0.0-macos-arm64.tar.gz"
-      sha256 "33c779ccb4f14103353570971122ad9118857d6dc9a6658e23a6a61594e2fe87"
+      url "https://github.com/tritpack/trit/releases/download/v1.5.0/trit-v1.5.0-macos-arm64.tar.gz"
+      sha256 "91800b8dc6e798ae384e3216cfd750e7ec8c6601657f1b90e2cc93ddf04f8386"
     end
     on_intel do
-      url "https://github.com/tritpack/trit/releases/download/v1.0.0/trit-v1.0.0-macos-x86_64.tar.gz"
-      sha256 "d40b416d60c35c3dae0e016986e8b07f1834deb4ee75825c17760b05cd7c3f5e"
+      url "https://github.com/tritpack/trit/releases/download/v1.5.0/trit-v1.5.0-macos-x86_64.tar.gz"
+      sha256 "1e3fa1459fed0dc4275e04e54fb62a7a4c60ebfe630bb50b39f5402abcd302ac"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/tritpack/trit/releases/download/v1.0.0/trit-v1.0.0-linux-arm64.tar.gz"
-      sha256 "4eb2d7ecba678ce824fbc217630221d9cb7479c8de9b80e19b3323951c787a42"
+      url "https://github.com/tritpack/trit/releases/download/v1.5.0/trit-v1.5.0-linux-arm64.tar.gz"
+      sha256 "f1304bf52bf3f4c3277242ec38490011a37687069a76319c00fb978d266b1331"
     end
     on_intel do
-      url "https://github.com/tritpack/trit/releases/download/v1.0.0/trit-v1.0.0-linux-x86_64.tar.gz"
-      sha256 "42fb1eda5b6590eeaf31e660f76f60b5e46ab830d728782cdcfed412636bc6a6"
+      url "https://github.com/tritpack/trit/releases/download/v1.5.0/trit-v1.5.0-linux-x86_64.tar.gz"
+      sha256 "9b4c2c8c1aba972beecd7b6308a124066a0d0d03f38ee1a3b6a271f1c7b3dfb9"
     end
   end
 
